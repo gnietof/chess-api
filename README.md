@@ -5,7 +5,7 @@ The Stockfish chess engine is available at https://stockfishchess.org/
 
 Currently the API has just one method which receives the current board status (and optionally ELO level and search depth) and returns the status of the game after best next movement.
 
-To create the running environment follow these steps:
+To run these application follow these steps:
 1. Create a new virtual environment for Python in your project folder.
 ```
 python3 -m venv venv
