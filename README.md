@@ -3,7 +3,27 @@
 A simple Python application which starts a FastAPI server accepting REST requests to create an interface with Stockfish chess engine.
 The Stockfish chess engine is available at https://stockfishchess.org/
 
-Currently the API has just one method which receives the current board status (and optionally ELO level and search depth) and returns 
+Currently the API has just one method which receives the current board status (and optionally ELO level and search depth) and returns the status of the game after best next movement.
+
+To create the running environment follow these steps:
+1. Create a new virtual environment for Python in your project folder.
+```
+python3 -m venv venv
+source venv/bin/activate
+```
+2. Then install all the required Python libraries.
+```
+pip install -r requirements.txt
+```
+3. Make sure uvicorn is installed.
+```
+pip install "uvicorn[standard]"
+```
+4. Use the following command to start the server.
+```
+uvicorn chess_api:app --reload
+``` 
+5. Make sure there is a .env file with the ENGINE_PATH property pointing to where Stockfish has been installed.
 
 ## API Methods
 ### `POST /analyze`
